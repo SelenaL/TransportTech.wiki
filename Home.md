@@ -5,3 +5,23 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 ###2. Etapp 
 * Projekti plaan 
 * Rakenduse ülesseadmine testkeskkonda
+* Autoriseerimine
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine
+
+###3. Etapp 
+* Agregeeritud andmete esitamine
+* Audentimine 
+
+###4. Etapp
+
+###5. Etapp  
+
+###6. Etapp 
+* Automaattestid
+* Jõudulustestid
+
+###7. Etapp 
+
+
+
