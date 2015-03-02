@@ -7,9 +7,9 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Autoriseerimine
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine
-* (X)HTML kehtivus (1p/etapp)
-* CSS kehtivus (1p/etapp)
-* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
+* (X)HTML kehtivus
+* CSS kehtivus
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###3. Etapp 
 * Agregeeritud andmete esitamine
@@ -17,9 +17,9 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * Andmete surumine (st. data push)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* (X)HTML kehtivus (1p/etapp)
-* CSS kehtivus (1p/etapp)
-* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
+* (X)HTML kehtivus
+* CSS kehtivus 
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###4. Etapp
 * AJAX kasutamine
