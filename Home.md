@@ -3,7 +3,7 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 
 ###2. Etapp 
 * Projekti plaan 
-* Rakenduse ülesseadmine testkeskkonda
+* Rakenduse üleslaadimine [testkeskkonda](http://kodu.ut.ee/~selenal/TransportTech/)
 * Autoriseerimine
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine
