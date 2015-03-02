@@ -1,5 +1,4 @@
 ### 1. Etapp - Prototüüp ja koodihalduse seadistamine (09.02 - 15.02)
-
 Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üles Giti repositooriumi ja valmis ka prototüüp, mida saab vaadata [Giti koodirepositooriumist](https://github.com/SelenaL/TransportTech/tree/master/Prototüüp ) või [lingina](https://pidoco.com/rabbit/api/prototypes/135352/pages/page0001.xhtml?mode=sketched&api_key=tQFGwjG6nwDTZyuPGCpCF64lenp6xFyRH1FkCcYh).
 
 ###2. Etapp 
@@ -8,20 +7,41 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Autoriseerimine
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine
+* (X)HTML kehtivus (1p/etapp)
+* CSS kehtivus (1p/etapp)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###3. Etapp 
 * Agregeeritud andmete esitamine
-* Audentimine 
+* Audentimine
+* (X)HTML kehtivus (1p/etapp)
+* CSS kehtivus (1p/etapp)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###4. Etapp
+* (X)HTML kehtivus (1p/etapp)
+* CSS kehtivus (1p/etapp)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###5. Etapp  
+* (X)HTML kehtivus (1p/etapp)
+* CSS kehtivus (1p/etapp)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###6. Etapp 
 * Automaattestid
 * Jõudulustestid
+* (X)HTML kehtivus 
+* CSS kehtivus 
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###7. Etapp 
-
-
-
+* Veebilehitsejate tugi
+* Aknasuuruste tugi 
+* Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
+* POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 
+* URI-de korrektne kasutamine
+* Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita 
+* (X)HTML kehtivus 
+* CSS kehtivus 
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
