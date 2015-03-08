@@ -2,7 +2,7 @@
 Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üles Giti repositooriumi ja valmis ka prototüüp, mida saab vaadata [Giti koodirepositooriumist](https://github.com/SelenaL/TransportTech/tree/master/Prototüüp ) või [lingina](https://pidoco.com/rabbit/api/prototypes/135352/pages/page0001.xhtml?mode=sketched&api_key=tQFGwjG6nwDTZyuPGCpCF64lenp6xFyRH1FkCcYh).
 
 ###2. Etapp 
--**Projekti plaan & Testkeskkond**
+**Projekti plaan & Testkeskkond**
 * Projekti plaan- Projekti plaaniks ongi [meie wiki lehekülg](https://github.com/SelenaL/TransportTech/wiki), mida me jooksvalt täiendame. 
 * Rakenduse üleslaadimine testkeskkonda- Valisime testkeskonnaks ut serveri, meie rakendust on võimalik näha: [http://kodu.ut.ee/~selenal/TransportTech/](http://kodu.ut.ee/~selenal/TransportTech/)
 * (X)HTML kehtivus
