@@ -4,9 +4,6 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 ###2. Etapp 
 * Projekti plaan 
 * Rakenduse üleslaadimine [testkeskkonda](http://kodu.ut.ee/~selenal/TransportTech/)
-* Autoriseerimine
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine
 * (X)HTML kehtivus
 * CSS kehtivus
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
@@ -17,6 +14,9 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * Andmete surumine (st. data push)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+* Autoriseerimine
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine
 * (X)HTML kehtivus
 * CSS kehtivus 
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
