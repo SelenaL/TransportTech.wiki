@@ -1,5 +1,4 @@
 Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?  
-
 Baasina kasutame CodeIgniterit ja booststrapi.  
 
 Programmeeriskeeled: PHP, HTML 5, JavaScript, CSS3.
