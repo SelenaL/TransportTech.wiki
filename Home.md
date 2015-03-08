@@ -3,7 +3,7 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 
 ###2. Etapp 
 -**Projekti plaan & Testkeskkond**
-* Projekti plaan- Meie projekti plaaniks ongi [see wiki lehekülg](https://github.com/SelenaL/TransportTech/wiki), mida me jooksvalt täiendame. 
+* Projekti plaan- Projekti plaaniks ongi [meie wiki lehekülg](https://github.com/SelenaL/TransportTech/wiki), mida me jooksvalt täiendame. 
 * Rakenduse üleslaadimine testkeskkonda- Valisime testkeskonnaks ut serveri, meie rakendust on võimalik näha: [http://kodu.ut.ee/~selenal/TransportTech/](http://kodu.ut.ee/~selenal/TransportTech/)
 * (X)HTML kehtivus
 * CSS kehtivus
