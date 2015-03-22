@@ -13,16 +13,16 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Andmete salvestamine andmebaasi - Minu kuulutuste lehel saab lisada kuulutusi andmebaasi [http://transporttech.cs.ut.ee/index.php/main/kuulutused](http://transporttech.cs.ut.ee/index.php/main/kuulutused)
 * Andmebaasi andmete esitamine - Avalehel on tabel, mis on moodustatud kahest tabelist: user ja kuulutus [http://transporttech.cs.ut.ee/index.php/main/home](http://transporttech.cs.ut.ee/index.php/main/home)
 * Agregeeritud andmete esitamine  - Minu kuulutuste lehel (allpool) on tabel, mis näitab kasutaja kuulutusi, kelle id nr on 1 [http://transporttech.cs.ut.ee/index.php/main/kuulutused](http://transporttech.cs.ut.ee/index.php/main/kuulutused)
-* Andmete surumine (st. data push)
-* Autentimine
-* Autoriseerimine
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * (X)HTML kehtivus
 * CSS kehtivus 
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###4. Etapp
+* Andmete surumine (st. data push)
+* Autentimine
+* Autoriseerimine
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * AJAX kasutamine
 * AJAX viited (bookmarks)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
