@@ -10,9 +10,9 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###3. Etapp 
-* Andmete salvestamine andmebaasi - Minu kuulutuste lehel saab lisada kuulutusi andmebaasi
-* Andmebaasi andmete esitamine - Avalehel on tabel, mis on moodustatud kahest tabelist: user ja kuulutus
-* Agregeeritud andmete esitamine  - Minu kuulutuste lehel (allpool) on tabel, mis näitab kasutaja kuulutusi, kelle id nr on 1
+* Andmete salvestamine andmebaasi - Minu kuulutuste lehel saab lisada kuulutusi andmebaasi [http://transporttech.cs.ut.ee/index.php/main/kuulutused](http://transporttech.cs.ut.ee/index.php/main/kuulutused)
+* Andmebaasi andmete esitamine - Avalehel on tabel, mis on moodustatud kahest tabelist: user ja kuulutus [http://transporttech.cs.ut.ee/index.php/main/home](http://transporttech.cs.ut.ee/index.php/main/home)
+* Agregeeritud andmete esitamine  - Minu kuulutuste lehel (allpool) on tabel, mis näitab kasutaja kuulutusi, kelle id nr on 1 [http://transporttech.cs.ut.ee/index.php/main/kuulutused](http://transporttech.cs.ut.ee/index.php/main/kuulutused)
 * Andmete surumine (st. data push)
 * Autentimine
 * Autoriseerimine
