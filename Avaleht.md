@@ -10,9 +10,9 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###3. Etapp 
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine
-* Agregeeritud andmete esitamine
+* Andmete salvestamine andmebaasi - Minu kuulutuste lehel saab lisada kuulutusi andmebaasi
+* Andmebaasi andmete esitamine - Avalehel on tabel, mis on moodustatud kahest tabelist: user ja kuulutus
+* Agregeeritud andmete esitamine  - Minu kuulutuste lehel (allpool) on tabel, mis näitab kasutaja kuulutusi, kelle id nr on 1
 * Andmete surumine (st. data push)
 * Autentimine
 * Autoriseerimine
