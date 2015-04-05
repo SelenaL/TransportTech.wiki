@@ -20,6 +20,11 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Agregeeritud andmete esitamine - Lehel Minu kuulutused öeldakse, kui palju on kasutajal kuulutusi
 * Autentimine - Facebook'iga sisse logimine
 * Autoriseerimine - lehele Minu kuulutused näevad selle sisu ainult sisse loginud kasutajad
+* (X)HTML kehtivus (1p/etapp)
+* CSS kehtivus (1p/etapp)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
+
+###5. Etapp  
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * Andmete surumine (st. data push)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
@@ -27,11 +32,6 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * AJAX viited (bookmarks)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
 * Päringute arvu ja mahu piiramine 
-* (X)HTML kehtivus (1p/etapp)
-* CSS kehtivus (1p/etapp)
-* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
-
-###5. Etapp  
 * (X)HTML kehtivus (1p/etapp)
 * CSS kehtivus (1p/etapp)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
