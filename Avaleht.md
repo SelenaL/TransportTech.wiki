@@ -17,11 +17,11 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###4. Etapp
-* Agregeeritud andmete esitamine
-* Andmete surumine (st. data push)
-* Autentimine
-* Autoriseerimine
+* Agregeeritud andmete esitamine - Lehel Minu kuulutused öeldakse, kui palju on kasutajal kuulutusi
+* Autentimine - Facebook'iga sisse logimine
+* Autoriseerimine - lehele Minu kuulutused näevad selle sisu ainult sisse loginud kasutajad
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+* Andmete surumine (st. data push)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * AJAX kasutamine
 * AJAX viited (bookmarks)
