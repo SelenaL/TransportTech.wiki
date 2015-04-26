@@ -4,11 +4,15 @@
 ## Pingdom
 ![Pingdom](http://i59.tinypic.com/dfkktd.jpg)
 ![Pigdom2](http://i58.tinypic.com/687eas.jpg)
+
+# Soovitatud lahendused
+1. Piltide optimeerimine 
+_Optimize the following images to reduce their size by 1.2MiB (30% reduction)._
+_Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction)._
+_Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png could save 18.4KiB (61% reduction)._
+Võtsime soovitatud lahenduse kasutusele, kuna väiksemate piltide korral laeb leht kiiremini ning antud optimeerimine ei mõjutanud piltide visuaalset väljanägemist ka suurte resolutioonide korral. 
 # Pärast optimeerimist
-Piltide optimeerimine:
-Optimize the following images to reduce their size by 1.2MiB (30% reduction).
-Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction).
-Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png could save 18.4KiB (61% reduction).
+
 
 Show how to fix
 Eliminate render-blocking JavaScript and CSS in above-the-fold content
@@ -35,7 +39,3 @@ Minify HTML
 Show how to fix
 Minify CSS
 Show how to fix
-
-
-
-Pingdom 
