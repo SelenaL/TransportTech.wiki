@@ -56,5 +56,11 @@ Selle abil antakse veebilehitsejatele ette aeg, kaua resursse vahemälus hoida, 
 Soovitati minimeerida CSS ja HTML failie. Võtsime lahenduse kasutusele, kuna tänu sellele võtavad CSS ja HTML failid vähem ruumi. CSSi minimeerimisel aitas Google PageSpeed, mis võimaldas alla laadida minimeeritud versiooni enda CSSist, HTMList kustutasime käsitsi tühjad read ära. 
 
 ### 5.Enable compression
- 
+Soovitati täiendada, .htaccsess faili, et resursse surutaks kokku. Võtsime kasutusele, kuna nii väheneb andmemaht ja suureneb lehe jõudlus. Lisasime .htaccsess faili järgmised read
+> <filesMatch ".(css|js|x?html?|php)$">
+
+> SetOutputFilter DEFLATE
+
+> </filesMatch>
+
 # Pärast optimeerimist
