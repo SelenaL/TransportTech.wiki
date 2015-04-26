@@ -28,3 +28,8 @@ Minify HTML
 Show how to fix
 Minify CSS
 Show how to fix
+
+
+
+Pingdom 
+
