@@ -3,7 +3,7 @@
 ![googleenne](http://i57.tinypic.com/4q4cxf.jpg)
 ## Pingdom
 ![Pingdom](http://i59.tinypic.com/dfkktd.jpg)
-![http://i58.tinypic.com/687eas.jpg](Pigdom2)
+![Pigdom2](http://i58.tinypic.com/687eas.jpg)
 # Pärast optimeerimist
 Piltide optimeerimine:
 Optimize the following images to reduce their size by 1.2MiB (30% reduction).
