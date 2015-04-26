@@ -6,7 +6,7 @@
 ![Pigdom2](http://i58.tinypic.com/687eas.jpg)
 
 # Soovitatud lahendused
-1. Optimize images
+1.Optimize images
 
 _Optimize the following images to reduce their size by 1.2MiB (30% reduction)._
 _Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction)._
@@ -14,11 +14,11 @@ _Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png cou
 
 Võtsime soovitatud lahenduse kasutusele, kuna väiksemate piltide korral laeb leht kiiremini ning antud optimeerimine ei mõjutanud piltide visuaalset väljanägemist ka suurte resolutioonide korral. 
 
-2. Eliminate render-blocking JavaScript and CSS in above-the-fold content 
+2.Eliminate render-blocking JavaScript and CSS in above-the-fold content 
 
 Eemaldasime üleliigsed Javascripti failid, mida me ei kasutanud, kuid soovitatud lahendust me siiski kasutusele ei võtnud, kuna selleks oleks tulnud lisada inline CSS, millest meil soovitati hoiduda. 
 
-3. Leverage browser caching
+3.Leverage browser caching
 
 Antud probleemi soovitati lahendada .htaccsess faili abil ja seda me ka tegime. Lisasime oma projekti .htaccsess faili ning sinna faili read
 
