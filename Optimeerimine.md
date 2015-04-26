@@ -1,7 +1,7 @@
 # Enne optimeerimist
-## Google PageSpeed
+## Google PageSpeed tulemused
 ![googleenne](http://i57.tinypic.com/4q4cxf.jpg)
-## Pingdom
+## Pingdom tulemused
 ![Pingdom](http://i59.tinypic.com/dfkktd.jpg)
 ![Pigdom2](http://i58.tinypic.com/687eas.jpg)
 
@@ -50,3 +50,8 @@ Soovitati täiendada, .htaccsess faili, et resursse surutaks kokku. Võtsime kas
     </filesMatch>
 
 # Pärast optimeerimist
+## Google PageSpeed tulemused
+![googlep2rast](http://i58.tinypic.com/2wrjh29.jpg)
+## Pingdom tulemused
+![pidgeonfixed](http://i61.tinypic.com/i77x21.jpg)
+![pingdom2](http://i61.tinypic.com/fwlpwy.jpg)
