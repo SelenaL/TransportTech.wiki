@@ -1,7 +1,21 @@
-Should Fix:
-Optimize images
+Piltide optimeerimine:
+Optimize the following images to reduce their size by 1.2MiB (30% reduction).
+Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction).
+Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png could save 18.4KiB (61% reduction).
+
 Show how to fix
 Eliminate render-blocking JavaScript and CSS in above-the-fold content
+
+None of the above-the-fold content on your page could be rendered without waiting for the following resources to load. Try to defer or asynchronously load blocking resources, or inline the critical portions of those resources directly in the HTML.
+Remove render-blocking JavaScript:
+http://transporttech.cs.ut.ee/pilt.js
+http://transporttech.cs.ut.ee/cufon-yui.js
+http://transporttech.cs.ut.ee/ChunkFive_400.font.js
+https://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js
+http://transporttech.cs.ut.ee/22r.js
+Optimize CSS Delivery of the following:
+http://fonts.googleapis.com/…css?family=Open+Sans:400,300,600,700,800
+http://transporttech.cs.ut.ee/kujundus.css
 Show how to fix
 Consider Fixing:
 Leverage browser caching
