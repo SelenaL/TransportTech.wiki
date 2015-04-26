@@ -13,6 +13,12 @@ _Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2Mi
 _Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png could save 18.4KiB (61% reduction)._
 
 Võtsime soovitatud lahenduse kasutusele, kuna väiksemate piltide korral laeb leht kiiremini ning antud optimeerimine ei mõjutanud piltide visuaalset väljanägemist ka suurte resolutioonide korral. 
+
+2. Eliminate render-blocking JavaScript and CSS in above-the-fold content (inglise keeles, sest eesti keeles raske leida täpselt sobivat tõlget).
+
+Eemaldasime üleliigsed Javascripti failid, mida me ei kasutanud, kuid soovitatud lahendust me siiski kasutusele ei võtnud, kuna selleks oleks tulnud lisada inline CSS, millest meil soovitati hoiduda. 
+
+
 # Pärast optimeerimist
 
 
