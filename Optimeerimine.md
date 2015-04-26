@@ -22,33 +22,33 @@ Eemaldasime üleliigsed Javascripti failid, mida me ei kasutanud, kuid soovitatu
 
 Antud probleemi soovitati lahendada .htaccsess faili abil ja seda me ka tegime. Lisasime oma projekti .htaccsess faili ning sinna faili read
 
-<IfModule mod_expires.c> 
+    <IfModule mod_expires.c> 
 
-ExpiresActive On
+    ExpiresActive On
 
-ExpiresByType image/jpg "access 1 year"
+    ExpiresByType image/jpg "access 1 year"
 
-ExpiresByType image/jpeg "access 1 year"
+    ExpiresByType image/jpeg "access 1 year"
 
-ExpiresByType image/gif "access 1 year"
+    ExpiresByType image/gif "access 1 year"
 
-ExpiresByType image/png "access 1 year"
+    ExpiresByType image/png "access 1 year"
 
-ExpiresByType text/css "access 1 month"
+    ExpiresByType text/css "access 1 month"
 
-ExpiresByType text/html "access 1 month"
+    ExpiresByType text/html "access 1 month"
 
-ExpiresByType application/pdf "access 1 month"
+    ExpiresByType application/pdf "access 1 month"
 
-ExpiresByType text/x-javascript "access 1 month"
+    ExpiresByType text/x-javascript "access 1 month"
 
-ExpiresByType application/x-shockwave-flash "access 1 month"
+    ExpiresByType application/x-shockwave-flash "access 1 month"
 
-ExpiresByType image/x-icon "access 1 year"
+    ExpiresByType image/x-icon "access 1 year"
 
-ExpiresDefault "access 1 month"
+    ExpiresDefault "access 1 month"
 
-</IfModule>
+    </IfModule>
 
 Selle abil antakse veebilehitsejatele ette aeg, kaua resursse vahemälus hoida, tänu millele ei pea brauser neid pidevalt uuesti küsima.
 
@@ -59,9 +59,7 @@ Soovitati minimeerida CSS ja HTML failie. Võtsime lahenduse kasutusele, kuna t�
 Soovitati täiendada, .htaccsess faili, et resursse surutaks kokku. Võtsime kasutusele, kuna nii väheneb andmemaht ja suureneb lehe jõudlus. Lisasime .htaccsess faili järgmised read
 
     <filesMatch ".(css|js|x?html?|php)$">
-
     SetOutputFilter DEFLATE
-
     </filesMatch>
 
 # Pärast optimeerimist
