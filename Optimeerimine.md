@@ -10,6 +10,7 @@
 _Optimize the following images to reduce their size by 1.2MiB (30% reduction)._
 _Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction)._
 _Losslessly compressing http://jackrugile.com/images/misc/noise-diagonal.png could save 18.4KiB (61% reduction)._
+
 Võtsime soovitatud lahenduse kasutusele, kuna väiksemate piltide korral laeb leht kiiremini ning antud optimeerimine ei mõjutanud piltide visuaalset väljanägemist ka suurte resolutioonide korral. 
 # Pärast optimeerimist
 
