@@ -50,7 +50,7 @@ Antud probleemi soovitati lahendada .htaccsess faili abil ja seda me ka tegime. 
 
 > </IfModule>
 
-
+Selle abil antakse veebilehitsejatele ette aeg, kaua resursse vahemälus hoida, tänu millele ei pea brauser neid pidevalt uuesti küsima.
 
 # Pärast optimeerimist
 
