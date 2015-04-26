@@ -26,17 +26,17 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 
 ###5. Etapp  
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* Andmete surumine (st. data push)
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-* AJAX kasutamine
-* AJAX viited (bookmarks)
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
-* Päringute arvu ja mahu piiramine 
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - lehte kontaktid saad kasutada ilma võrguühenduseta
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Minu kuulutuste lehel saab oma kuulutusi, vajutades nupule "Vaata minu kuulutusi"
+* Päringute arvu ja mahu piiramine - [https://github.com/SelenaL/TransportTech/wiki/Optimeerimine](https://github.com/SelenaL/TransportTech/wiki/Optimeerimine)
 * (X)HTML kehtivus (1p/etapp)
 * CSS kehtivus (1p/etapp)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###6. Etapp 
+* Andmete surumine (st. data push)
+* AJAX kasutamine
+* AJAX viited (bookmarks)
 * Automaattestid
 * Jõudulustestid
 * (X)HTML kehtivus 
