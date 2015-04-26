@@ -1,4 +1,4 @@
-![googleenne](http://tinypic.com/r/4q4cxf/8)
+![googleenne](http://i57.tinypic.com/4q4cxf.jpg)
 
 Piltide optimeerimine:
 Optimize the following images to reduce their size by 1.2MiB (30% reduction).
