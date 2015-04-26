@@ -1,3 +1,5 @@
+![googleenne](http://tinypic.com/r/4q4cxf/8)
+
 Piltide optimeerimine:
 Optimize the following images to reduce their size by 1.2MiB (30% reduction).
 Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction).
