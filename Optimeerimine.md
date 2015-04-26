@@ -1,5 +1,8 @@
+# Enne optimeerimist
+## Google PageSpeed
 ![googleenne](http://i57.tinypic.com/4q4cxf.jpg)
 
+# Pärast optimeerimist
 Piltide optimeerimine:
 Optimize the following images to reduce their size by 1.2MiB (30% reduction).
 Losslessly compressing http://transporttech.cs.ut.ee/reka5.png could save 1.2MiB (30% reduction).
@@ -34,4 +37,3 @@ Show how to fix
 
 
 Pingdom 
-
