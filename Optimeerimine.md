@@ -52,31 +52,9 @@ Antud probleemi soovitati lahendada .htaccsess faili abil ja seda me ka tegime. 
 
 Selle abil antakse veebilehitsejatele ette aeg, kaua resursse vahemälus hoida, tänu millele ei pea brauser neid pidevalt uuesti küsima.
 
+### 4. Minify CSS and HTML
+Soovitati minimeerida CSS ja HTML failie. Võtsime lahenduse kasutusele, kuna tänu sellele võtavad CSS ja HTML failid vähem ruumi. CSSi minimeerimisel aitas Google PageSpeed, mis võimaldas alla laadida minimeeritud versiooni enda CSSist, HTMList kustutasime käsitsi tühjad read ära. 
+
+### 5.Enable compression
+ 
 # Pärast optimeerimist
-
-
-Show how to fix
-Eliminate render-blocking JavaScript and CSS in above-the-fold content
-
-None of the above-the-fold content on your page could be rendered without waiting for the following resources to load. Try to defer or asynchronously load blocking resources, or inline the critical portions of those resources directly in the HTML.
-Remove render-blocking JavaScript:
-http://transporttech.cs.ut.ee/pilt.js
-http://transporttech.cs.ut.ee/cufon-yui.js
-http://transporttech.cs.ut.ee/ChunkFive_400.font.js
-https://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js
-http://transporttech.cs.ut.ee/22r.js
-Optimize CSS Delivery of the following:
-http://fonts.googleapis.com/…css?family=Open+Sans:400,300,600,700,800
-http://transporttech.cs.ut.ee/kujundus.css
-Show how to fix
-Consider Fixing:
-Leverage browser caching
-Show how to fix
-Enable compression
-Show how to fix
-Minify JavaScript
-Show how to fix
-Minify HTML
-Show how to fix
-Minify CSS
-Show how to fix
