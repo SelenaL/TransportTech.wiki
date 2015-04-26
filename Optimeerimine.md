@@ -58,9 +58,9 @@ Soovitati minimeerida CSS ja HTML failie. V천tsime lahenduse kasutusele, kuna t�
 ### 5.Enable compression
 Soovitati t채iendada, .htaccsess faili, et resursse surutaks kokku. V천tsime kasutusele, kuna nii v채heneb andmemaht ja suureneb lehe j천udlus. Lisasime .htaccsess faili j채rgmised read
 
- <filesMatch ".(css|js|x?html?|php)$">
+<filesMatch ".(css|js|x?html?|php)$">
 
- SetOutputFilter DEFLATE
+SetOutputFilter DEFLATE
 
 </filesMatch>
 
