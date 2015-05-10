@@ -14,9 +14,14 @@ Testitud on põhifunktsionaalsusi:
 
 5) väljalogimine
 
-Testitud funktsionaalsused
+Testitud funktsionaalsused:
+
 Andmete salvestamine andmebaasi
+
 Andmebaasi andmete esitamine
+
 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+
 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
