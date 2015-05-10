@@ -1,6 +1,6 @@
 Testid on koostatud kasutades Firefox pluginat Selenium IDE, mille abil ka neid käivitada saab.
 
-Testid asuvad kaustas testid
+Testid asuvad failis Automaattestid.html
 
 Testitud on põhifunktsionaalsusi:
 
