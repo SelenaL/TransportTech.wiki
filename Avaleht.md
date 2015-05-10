@@ -34,16 +34,16 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)
 
 ###6. Etapp 
-* Andmete surumine (st. data push)
-* AJAX kasutamine
-* AJAX viited (bookmarks)
-* Automaattestid
-* Jõudulustestid
+* [Automaattestid](https://github.com/SelenaL/TransportTech/wiki/Automaattestid)
+* [Jõudlustestid](https://github.com/SelenaL/TransportTech/wiki/J%C3%B5udlustestid)
 * (X)HTML kehtivus 
 * CSS kehtivus 
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###7. Etapp 
+* Andmete surumine (st. data push)
+* AJAX kasutamine
+* AJAX viited (bookmarks)
 * Veebilehitsejate tugi
 * Aknasuuruste tugi 
 * Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
