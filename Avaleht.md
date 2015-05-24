@@ -41,6 +41,7 @@ Valisime enda projekti teemaks transpodrivahenduse veebirakenduse, seadsime üle
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)
 
 ###7. Etapp 
+* [Funktsionaalsused](https://github.com/SelenaL/TransportTech/wiki/Funktsionaalsused)
 * Andmete surumine (st. data push)
 * AJAX kasutamine
 * AJAX viited (bookmarks)
