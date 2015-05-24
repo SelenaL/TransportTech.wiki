@@ -1,5 +1,5 @@
-Sisse logimine Facebookiga
-Kõigi kuulutuste vaatamine
-Oma kuulutuste vaatamine
-Oma kuulutuse lisamine
-Oma kuulutuste arvu vaatamine
+1. Sisse logimine Facebookiga
+1. Kõigi kuulutuste vaatamine
+1. Oma kuulutuste vaatamine
+1. Oma kuulutuse lisamine
+1. Oma kuulutuste arvu vaatamine
